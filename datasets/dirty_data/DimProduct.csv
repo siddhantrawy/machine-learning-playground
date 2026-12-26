@@ -1,0 +1,151 @@
+ProductKey,ProductCode,ProductName,Category,UnitCost
+1,PRD-00001,Synthetic Product 00001,Packaging,304.42
+2,PRD-00002,Synthetic Product 00002,STATIONERY,254.27
+3,PRD-00003,Synthetic Product 00003,Home Appliances,476.18
+4,PRD-00004,Synthetic Product 00004,furniture,621.20
+5,PRD-00005,Synthetic Product 00005,Service,455.72
+6,PRD-00006,Synthetic Product 00006,SERVICES,120.35
+7,PRD-00007,Synthetic Product 00007,Packing,86.27
+8,PRD-00008,Synthetic Product 00008,services,457.73
+9,PRD-00009,Synthetic Product 00009,Electronic,351.37
+10,PRD-00010,Synthetic Product 00010,PACKAGING,250.23
+11,PRD-00011,Synthetic Product 00011,stationery,349.40
+12,PRD-00012,Synthetic Product 00012,Appliances,223.73
+13,PRD-00013,Synthetic Product 00013,stationery,452.86
+14,PRD-00014,Synthetic Product 00014,Furniture,101.06
+15,PRD-00015,Synthetic Product 00015,Furnitures,88.57
+16,PRD-00016,Synthetic Product 00016,appliances,782.93
+17,PRD-00017,Synthetic Product 00017,Services,421.36
+18,PRD-00018,Synthetic Product 00018,Furnitures,89.46
+19,PRD-00019,Synthetic Product 00019,services,621.32
+20,PRD-00020,Synthetic Product 00020,packaging,829.72
+21,PRD-00021,Synthetic Product 00021,Service,504.73
+22,PRD-00022,Synthetic Product 00022,Electronic,654.88
+23,PRD-00023,Synthetic Product 00023,appliances,334.27
+24,PRD-00024,Synthetic Product 00024,Electronics,395.83
+25,PRD-00025,Synthetic Product 00025,Furniture,326.44
+26,PRD-00026,Synthetic Product 00026,Furniture,788.08
+27,PRD-00027,Synthetic Product 00027, Furniture,204.89
+28,PRD-00028,Synthetic Product 00028,Furnitures,56.36
+29,PRD-00029,Synthetic Product 00029,appliances,298.48
+30,PRD-00030,Synthetic Product 00030,Services,305.98
+31,PRD-00031,Synthetic Product 00031,Packing,347.68
+32,PRD-00032,Synthetic Product 00032,Stationery,534.49
+33,PRD-00033,Synthetic Product 00033,Furniture,527.09
+34,PRD-00034,Synthetic Product 00034,PACKAGING,25.14
+35,PRD-00035,Synthetic Product 00035,packaging,178.95
+36,PRD-00036,Synthetic Product 00036,Stationery,691.89
+37,PRD-00037,Synthetic Product 00037,Electronic,639.23
+38,PRD-00038,Synthetic Product 00038,Electronic,392.87
+39,PRD-00039,Synthetic Product 00039,Electronic,852.96
+40,PRD-00040,Synthetic Product 00040,Packing,397.98
+41,PRD-00041,Synthetic Product 00041, Furniture,660.76
+42,PRD-00042,Synthetic Product 00042,Furnitures,357.93
+43,PRD-00043,Synthetic Product 00043,ELECTRONICS ,50.69
+44,PRD-00044,Synthetic Product 00044,Appliances,167.90
+45,PRD-00045,Synthetic Product 00045,Stationery,626.16
+46,PRD-00046,Synthetic Product 00046,Stationary,900.40
+47,PRD-00047,Synthetic Product 00047,Electronic,389.43
+48,PRD-00048,Synthetic Product 00048,Packaging,
+49,PRD-00049,Synthetic Product 00049,Electronics,184.27
+50,PRD-00050,Synthetic Product 00050,services,134.30
+51,PRD-00051,Synthetic Product 00051,PACKAGING,616.73
+52,PRD-00052,Synthetic Product 00052,ELECTRONICS ,350.90
+53,PRD-00053,Synthetic Product 00053,stationery,794.28
+54,PRD-00054,Synthetic Product 00054,STATIONERY,626.04
+55,PRD-00055,Synthetic Product 00055,services,138.57
+56,PRD-00056,Synthetic Product 00056,Packing,"1,001.44"
+57,PRD-00057,Synthetic Product 00057,Electronics,626.61
+58,PRD-00058,Synthetic Product 00058,PACKAGING,58.58
+59,PRD-00059,Synthetic Product 00059,Home Appliances,51.74
+60,PRD-00060,Synthetic Product 00060,electronics,306.41
+61,PRD-00061,Synthetic Product 00061,electronics,278.54
+62,PRD-00062,Synthetic Product 00062,Furniture,295.92
+63,PRD-00063,Synthetic Product 00063,Services,847.89
+64,PRD-00064,Synthetic Product 00064,Home Appliances,84.24
+65,PRD-00065,Synthetic Product 00065,Furniture,344.52
+66,PRD-00066,Synthetic Product 00066,Services,434.13
+67,PRD-00067,Synthetic Product 00067,services,
+68,PRD-00068,Synthetic Product 00068,Electronic,81.03
+69,PRD-00069,Synthetic Product 00069, Furniture,676.78
+70,PRD-00070,Synthetic Product 00070,services,525.34
+71,PRD-00071,Synthetic Product 00071,Appliances,151.00
+72,PRD-00072,Synthetic Product 00072,electronics,574.27
+73,PRD-00073,Synthetic Product 00073,Packing,30.21
+74,PRD-00074,Synthetic Product 00074,STATIONERY,
+75,PRD-00075,Synthetic Product 00075,services,
+76,PRD-00076,Synthetic Product 00076,Appliance,
+77,PRD-00077,Synthetic Product 00077,stationery,756.47
+78,PRD-00078,Synthetic Product 00078,ELECTRONICS ,102.74
+79,PRD-00079,Synthetic Product 00079,ELECTRONICS ,770.23
+80,PRD-00080,Synthetic Product 00080,Furnitures,253.71
+81,PRD-00081,Synthetic Product 00081,PACKAGING,
+82,PRD-00082,Synthetic Product 00082,Furnitures,367.89
+83,PRD-00083,Synthetic Product 00083, Furniture,
+84,PRD-00084,Synthetic Product 00084,Stationery,610.03
+85,PRD-00085,Synthetic Product 00085,STATIONERY,799.90
+86,PRD-00086,Synthetic Product 00086,Packing,554.51
+87,PRD-00087,Synthetic Product 00087,Appliances,664.43
+88,PRD-00088,Synthetic Product 00088,Stationary,291.41
+89,PRD-00089,Synthetic Product 00089,Packaging,866.61
+90,PRD-00090,Synthetic Product 00090,appliances,380.82
+91,PRD-00091,Synthetic Product 00091,ELECTRONICS ,105.89
+92,PRD-00092,Synthetic Product 00092,Services,341.89
+93,PRD-00093,Synthetic Product 00093,PACKAGING,828.54
+94,PRD-00094,Synthetic Product 00094,Stationary,289.13
+95,PRD-00095,Synthetic Product 00095,electronics,390.72
+96,PRD-00096,Synthetic Product 00096,Furnitures,199.39
+97,PRD-00097,Synthetic Product 00097,SERVICES,242.48
+98,PRD-00098,Synthetic Product 00098,electronics,222.56
+99,PRD-00099,Synthetic Product 00099,Stationary,565.53
+100,PRD-00100,Synthetic Product 00100,Appliance,340.08
+101,PRD-00101,Synthetic Product 00101,Home Appliances,311.98
+102,PRD-00102,Synthetic Product 00102,appliances,376.43
+103,PRD-00103,Synthetic Product 00103,STATIONERY,842.03
+104,PRD-00104,Synthetic Product 00104,Home Appliances,664.21
+105,PRD-00105,Synthetic Product 00105,services,137.08
+106,PRD-00106,Synthetic Product 00106,STATIONERY,125.62
+107,PRD-00107,Synthetic Product 00107,PACKAGING,154.51
+108,PRD-00108,Synthetic Product 00108,PACKAGING,623.57
+109,PRD-00109,Synthetic Product 00109,Stationary,31.11
+110,PRD-00110,Synthetic Product 00110,Services,132.79
+111,PRD-00111,Synthetic Product 00111,Packing,303.60
+112,PRD-00112,Synthetic Product 00112,ELECTRONICS ,574.04
+113,PRD-00113,Synthetic Product 00113,STATIONERY,11.38
+114,PRD-00114,Synthetic Product 00114,Stationary,190.62
+115,PRD-00115,Synthetic Product 00115, Furniture,422.18
+116,PRD-00116,Synthetic Product 00116,electronics,189.29
+117,PRD-00117,Synthetic Product 00117,Electronics,840.13
+118,PRD-00118,Synthetic Product 00118,electronics,804.04
+119,PRD-00119,Synthetic Product 00119,services,183.65
+120,PRD-00120,Synthetic Product 00120,PACKAGING,784.61
+121,PRD-00121,Synthetic Product 00121,Stationery,512.44
+122,PRD-00122,Synthetic Product 00122,stationery,413.06
+123,PRD-00123,Synthetic Product 00123,Services,334.86
+124,PRD-00124,Synthetic Product 00124, Furniture,203.78
+125,PRD-00125,Synthetic Product 00125,Packing,182.91
+126,PRD-00126,Synthetic Product 00126,Furniture,247.13
+127,PRD-00127,Synthetic Product 00127,Packaging,377.60
+128,PRD-00128,Synthetic Product 00128, Furniture,147.67
+129,PRD-00129,Synthetic Product 00129,Furnitures,322.10
+130,PRD-00130,Synthetic Product 00130,Furniture,570.60
+131,PRD-00131,Synthetic Product 00131,Furnitures,531.29
+132,PRD-00132,Synthetic Product 00132,SERVICES,765.81
+133,PRD-00133,Synthetic Product 00133,stationery,295.85
+134,PRD-00134,Synthetic Product 00134,Furnitures,842.57
+135,PRD-00135,Synthetic Product 00135,services,385.21
+136,PRD-00136,Synthetic Product 00136,PACKAGING,38.97
+137,PRD-00137,Synthetic Product 00137,electronics,964.20
+138,PRD-00138,Synthetic Product 00138,electronics,
+139,PRD-00139,Synthetic Product 00139, Furniture,124.60
+140,PRD-00140,Synthetic Product 00140,Furniture,553.75
+141,PRD-00141,Synthetic Product 00141,ELECTRONICS ,638.84
+142,PRD-00142,Synthetic Product 00142,Packaging,650.01
+143,PRD-00143,Synthetic Product 00143,Appliance,718.90
+144,PRD-00144,Synthetic Product 00144,STATIONERY,164.83
+145,PRD-00145,Synthetic Product 00145,electronics,
+146,PRD-00146,Synthetic Product 00146,STATIONERY,716.76
+147,PRD-00147,Synthetic Product 00147,services,69.04
+148,PRD-00148,Synthetic Product 00148,furniture,326.24
+149,PRD-00149,Synthetic Product 00149,PACKAGING,353.72
+150,PRD-00150,Synthetic Product 00150,ELECTRONICS ,586.60

@@ -1,0 +1,35 @@
+TableName,ColumnName,DataType,KeyType,Description
+DimCustomer,CustomerKey,int64,Primary Key,Customer Key.
+DimCustomer,CustomerCode,str,Attribute,"Customer code as typed: case and spaces vary, some rows blank, some rows an alias."
+DimCustomer,CustomerName,str,Attribute,Customer Name.
+DimCustomer,Region,str,Attribute,Region as typed by the user (L1: free text to map through MapRegion).
+DimCustomer,Tier,str,Attribute,Tier.
+DimProduct,ProductKey,int64,Primary Key,Product Key.
+DimProduct,ProductCode,str,Attribute,Product code as typed: case and spaces vary; some codes do not exist in DimProduct.
+DimProduct,ProductName,str,Attribute,Product Name.
+DimProduct,Category,str,Attribute,Category.
+DimProduct,UnitCost,str,Attribute,Product cost as text with thousands separators; blank where unknown.
+MapRegion,RegionAlias,str,Primary Key,Region Alias.
+MapRegion,RegionName,str,Attribute,Region Name.
+WideMonthlyTargets,ProductCode,str,Primary Key,Product code as typed: case and spaces vary; some codes do not exist in DimProduct.
+WideMonthlyTargets,Jan-2025,float64,Attribute,Jan-2025.
+WideMonthlyTargets,Feb-2025,float64,Attribute,Feb-2025.
+WideMonthlyTargets,Mar-2025,float64,Attribute,Mar-2025.
+WideMonthlyTargets,Apr-2025,float64,Attribute,Apr-2025.
+WideMonthlyTargets,May-2025,float64,Attribute,May-2025.
+WideMonthlyTargets,Jun-2025,float64,Attribute,Jun-2025.
+WideMonthlyTargets,Jul-2025,float64,Attribute,Jul-2025.
+WideMonthlyTargets,Aug-2025,float64,Attribute,Aug-2025.
+WideMonthlyTargets,Sep-2025,float64,Attribute,Sep-2025.
+WideMonthlyTargets,Oct-2025,float64,Attribute,Oct-2025.
+WideMonthlyTargets,Nov-2025,float64,Attribute,Nov-2025.
+WideMonthlyTargets,Dec-2025,float64,Attribute,Dec-2025.
+FactTransactions,TransactionID,int64,Primary Key,Sales line identifier. Unique in the clean truth; duplicated on purpose in the export.
+FactTransactions,TransactionDate,str,Attribute,"Date of the sale as text. Mostly YYYY-MM-DD; some rows use dd/mm/yyyy, Mon d, yyyy or yyyymmdd."
+FactTransactions,CustomerCode,str,Foreign Key,"Customer code as typed: case and spaces vary, some rows blank, some rows an alias."
+FactTransactions,ProductCode,str,Foreign Key,Product code as typed: case and spaces vary; some codes do not exist in DimProduct.
+FactTransactions,Region,str,Foreign Key,Region as typed by the user (L1: free text to map through MapRegion).
+FactTransactions,Quantity,int64,Attribute,Units sold; negative for a return.
+FactTransactions,UnitPrice,float64,Attribute,Price per unit in the row currency.
+FactTransactions,Currency,str,Attribute,"SAR, USD or AED (SAR only at L1 and L2)."
+FactTransactions,Amount,str,Attribute,"Line amount as text: plain numbers, or with separators, prefixes, trailing spaces or accounting brackets."
